@@ -4,7 +4,9 @@
   "description": "Byggeverktøy for HoldtDeOrd.no (kompilerer Tailwind CSS til assets/tailwind.css)",
   "scripts": {
     "build": "tailwindcss --postcss -c tailwind.config.js -i src/tailwind.css -o assets/tailwind.css --minify",
-    "watch": "tailwindcss --postcss -c tailwind.config.js -i src/tailwind.css -o assets/tailwind.css --watch"
+    "watch": "tailwindcss --postcss -c tailwind.config.js -i src/tailwind.css -o assets/tailwind.css --watch",
+    "sjekk:lenker": "node scripts/sjekk-lenker.mjs",
+    "test": "npm run sjekk:lenker"
   },
   "devDependencies": {
     "autoprefixer": "10.6.1",

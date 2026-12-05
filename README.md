@@ -16,3 +16,11 @@ npm run build    # skriver minifisert assets/tailwind.css
 - Hvilke filer som skannes for klasser står i `content` i `tailwind.config.js`. Nye mapper med HTML må legges til der.
 - Klasser som settes sammen i JavaScript (f.eks. `` `bg-${farge}-100` ``) finnes ikke som hel tekst i filene og må stå i `safelist` i `tailwind.config.js`.
 - Husk å committe den oppdaterte `assets/tailwind.css` sammen med HTML-endringen.
+
+## Kontroll før commit
+
+```bash
+npm test   # sjekker at alle interne lenker peker til filer som finnes
+```
+
+Reglene og hva som håndhever dem står i `AGENTS.md`.
