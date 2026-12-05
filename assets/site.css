@@ -1,12 +1,45 @@
-/* HoldtDeOrd.no – felles stil for alle sider (lastes etter sidens egen <style>). */
+/* HoldtDeOrd.no – felles stil for alle sider. En side som må avvike, legger en egen <style> etter denne filen. */
 :root {
   --hdo-duration: 200ms;
   --hdo-ease: cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-/* Én felles varighet og kurve for overganger */
-.nav-link { transition: color var(--hdo-duration) var(--hdo-ease); }
-.nav-link:after { transition: width var(--hdo-duration) var(--hdo-ease); }
+html { scroll-behavior: smooth; }
+
+#bg-particles {
+  opacity: 0.25;
+  mix-blend-mode: screen;
+  z-index: -1;
+}
+
+.content-box {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.nav-link {
+  position: relative;
+  padding-bottom: 4px;
+  transition: color var(--hdo-duration) var(--hdo-ease);
+}
+.nav-link:after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 3px;
+  bottom: 0;
+  left: 0;
+  background-color: #2563eb;
+  transition: width var(--hdo-duration) var(--hdo-ease);
+}
+.nav-link:hover:after,
+.nav-link.active:after {
+  width: 100%;
+}
+
+section h1, section h2, section h3, main h1, main h2, main h3 { hyphens: auto; overflow-wrap: break-word; }
 
 /* Kort løftes ved hover (sterkere skygge, ikke svakere) */
 .card-lift,

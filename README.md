@@ -20,7 +20,7 @@ npm run build    # skriver minifisert assets/tailwind.css
 ## Kontroll før commit
 
 ```bash
-npm test   # sjekker at alle interne lenker peker til filer som finnes
+npm test   # sjekker interne lenker og at ingen side kopierer stil fra assets/site.css
 ```
 
 Reglene og hva som håndhever dem står i `AGENTS.md`.
