@@ -8,7 +8,8 @@
     "sjekk:lenker": "node scripts/sjekk-lenker.mjs",
     "sjekk:css": "node scripts/sjekk-css.mjs",
     "sjekk:meny": "node scripts/sjekk-meny.mjs",
-    "test": "npm run sjekk:lenker && npm run sjekk:css && npm run sjekk:meny"
+    "sjekk:tailwind": "node scripts/sjekk-tailwind.mjs",
+    "test": "npm run sjekk:lenker && npm run sjekk:css && npm run sjekk:meny && npm run sjekk:tailwind"
   },
   "devDependencies": {
     "autoprefixer": "10.6.1",
